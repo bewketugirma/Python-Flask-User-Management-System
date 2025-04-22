@@ -3,6 +3,8 @@
 from flask import Flask, render_template, request, redirect, url_for, flash
 from config import Config
 from models import db, User
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.config.from_object(Config)
 db.init_app(app)
